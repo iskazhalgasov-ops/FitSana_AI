@@ -1,0 +1,83 @@
+[
+  {
+    "dataset": "1. Қолданыстағы тарифтер",
+    "catalog": [
+      {
+        "id": 1,
+        "name": "Стандарт",
+        "description": "Өз бетінше тұрақты жаттығуға арналған",
+        "price": 18000,
+        "days": 30,
+        "coaching": 0
+      },
+      {
+        "id": 2,
+        "name": "Премиум",
+        "description": "Барлық қызметтер және жаттықтырушы қолдауы",
+        "price": 30000,
+        "days": 30,
+        "coaching": 4
+      }
+    ],
+    "budget": 30000,
+    "expected_status": "recommended",
+    "expected_plan": "Премиум",
+    "actual_status": "recommended",
+    "actual_plan": "Премиум",
+    "passed": true,
+    "explanation": "«Премиум» — 30 000 ₸, 30 күн. Жеке сабақ саны — 4.\nЖеке жаттықтырушыны таңдадыңыз. Осы бюджетке сай тарифтердің ішінен жеке сабақ саны ең көп."
+  },
+  {
+    "dataset": "2. Жеке сабақсыз тарифтер",
+    "catalog": [
+      {
+        "id": 1,
+        "name": "Стандарт",
+        "description": "Өз бетінше тұрақты жаттығуға арналған",
+        "price": 18000,
+        "days": 30,
+        "coaching": 0
+      }
+    ],
+    "budget": 30000,
+    "expected_status": "no_plans",
+    "expected_plan": null,
+    "actual_status": "no_plans",
+    "actual_plan": null,
+    "passed": true,
+    "explanation": "Қазір жеке сабақ қарастырылған тариф жоқ."
+  },
+  {
+    "dataset": "3. Жаңа клубтың үш тарифі",
+    "catalog": [
+      {
+        "id": 101,
+        "name": "Базалық",
+        "price": 19000,
+        "days": 30,
+        "coaching": 0
+      },
+      {
+        "id": 102,
+        "name": "Жеке 2",
+        "price": 28000,
+        "days": 30,
+        "coaching": 2
+      },
+      {
+        "id": 103,
+        "name": "Кеңейтілген",
+        "price": 50000,
+        "days": 60,
+        "coaching": 8
+      }
+    ],
+    "budget": 30000,
+    "expected_status": "recommended",
+    "expected_plan": "Жеке 2",
+    "actual_status": "recommended",
+    "actual_plan": "Жеке 2",
+    "passed": true,
+    "explanation": "«Жеке 2» — 28 000 ₸, 30 күн. Жеке сабақ саны — 2.\nЖеке жаттықтырушыны таңдадыңыз. Осы бюджетке сай тарифтердің ішінен жеке сабақ саны ең көп."
+  }
+]

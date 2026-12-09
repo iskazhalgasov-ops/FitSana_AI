@@ -1,0 +1,86 @@
+.fit-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.standard .activity td{white-space:normal;overflow-wrap:anywhere;vertical-align:top;max-width:370px}
+.standard .activity td:first-child{min-width:120px}
+.standard .ai-result{border:1px solid #657443}
+.standard .ai-result p{white-space:pre-line;color:#e3ecd6}
+.standard nav a{margin-right:10px}
+.analysis-nav a{display:inline-block;margin-right:14px}
+
+[data-node="285"] > [data-node="291"]{background:#262d2f url("/static/gym-hero.jpg") center/cover no-repeat !important}
+
+/* Shared navigation is usable above both the working club views and the public assistant. */
+:root{--lime:#d4ff49;--paper:#f1f4ed;--muted:#abb6b0;--line:#343d38;--panel:#1b2220}
+.standard,.legacy{background:#101512;color:var(--paper)}
+.standard header.site-header,.legacy .site-header{display:block;position:relative;z-index:4;padding:0;background:#101511;border-bottom:1px solid #354033}
+.head-inner{width:min(1280px,94%);min-height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{display:inline-flex;align-items:center;gap:10px;font-size:24px;font-weight:770;letter-spacing:-1.5px;white-space:nowrap}
+.monogram{display:grid;place-items:center;width:32px;height:34px;border-radius:8px 3px 8px 3px;background:var(--lime);color:#142012;font-style:italic;font-size:23px;font-weight:800;line-height:1}
+.site-header nav,.standard .site-header nav,.direct-nav{display:flex;align-items:center;gap:22px;font-size:14px}
+.standard .site-header nav a,.site-header nav a{margin:0;line-height:1.3}
+.site-header nav a[aria-current=page]:not(.assistant-link){color:var(--paper);text-decoration:underline;text-underline-offset:6px}
+.site-header .assistant-link{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border:1px solid #637347;border-radius:8px;background:#273421;color:#defc8b;font-weight:650;white-space:nowrap}
+.site-header nav .assistant-link:hover,.site-header nav .assistant-link:focus-visible{color:#142012;background:var(--lime);text-decoration:none}
+.more-nav{position:relative}.more-nav summary{cursor:pointer;min-height:36px;display:flex;align-items:center;color:var(--paper);list-style:none}.more-nav summary::after{content:"⌄";margin-left:5px}.more-nav summary::-webkit-details-marker{display:none}
+.more-nav>div{position:absolute;top:40px;right:0;min-width:180px;display:grid;padding:8px;border:1px solid #485445;border-radius:10px;background:#19211b;box-shadow:0 9px 25px #0005}
+.more-nav>div a{padding:8px 10px;border-radius:5px}.more-nav>div a:hover{background:#303a2a}
+.public-register{color:var(--paper);font-weight:600}.standard main.access-layout,.standard main.dashboard{width:min(1280px,94%);max-width:none;margin:30px auto 54px;padding:0}
+.standard main.access-layout{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(320px,.88fr);gap:20px;align-items:stretch;min-height:min(590px,75vh)}
+.standard section.brand-hero{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:350px;overflow:hidden;border:1px solid #43513b;border-radius:17px;padding:clamp(26px,3.8vw,54px);background:#18241d url("/static/gym-hero.jpg") 60% center/cover no-repeat}
+.brand-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(82deg,rgba(7,16,10,.95) 2%,rgba(9,19,12,.75) 46%,rgba(12,18,13,.08) 100%),linear-gradient(0deg,rgba(12,18,12,.54),transparent 70%)}
+.hero-copy{max-width:510px}.standard .brand-hero .hero-label{color:#d9f59d;font-size:clamp(13px,1.25vw,17px);font-weight:650;letter-spacing:.012em;margin:0 0 16px}
+.standard .brand-hero h1{margin:0;color:#f4f6ed;font-size:clamp(50px,6vw,88px);font-weight:720;line-height:.99;letter-spacing:-.075em;white-space:nowrap}
+.brand-hero h1 em{font-style:normal;color:var(--lime)}.standard .brand-hero .hero-info{color:#e0e8de;max-width:380px;font-size:clamp(14px,1.28vw,18px);line-height:1.55;margin:18px 0 22px}
+.hero-button,.dash-link{display:inline-flex;align-items:center;min-height:42px;border-radius:8px;font-size:14px;font-weight:650}
+.hero-button{background:var(--lime);color:#10200f;padding:10px 18px}.hero-button:hover,.standard .primary:hover{background:#e5ff88}
+.standard section.access-card{background:#1a211c;border:1px solid var(--line);padding:clamp(24px,3.4vw,48px);display:flex;flex-direction:column;justify-content:center}
+.standard .access-card h2,.standard .dash-assist h2{font-size:clamp(24px,2.1vw,34px);letter-spacing:-.05em}
+.standard .access-card h2{margin:0 0 24px}.standard .access-card .account-links{margin-bottom:0}
+.standard .field span{font-size:14px;color:#d9e0d8}.standard .field input,.standard .field select{min-height:44px;background:#111814;border-color:#49554a;border-radius:7px;color:#f1f4ed}
+.standard .field input::placeholder{color:#9ca89f}.standard .primary{background:var(--lime);color:#14200f;min-height:44px}
+.register-grid,.dashboard-lower{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.consent{display:flex;align-items:center;gap:8px;font-size:13px;color:#d6ded6}.consent input{flex:none}
+.dash-intro{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px}
+.standard .dashboard section,.standard .analysis section,.standard .account-card{border:1px solid var(--line);background-color:var(--panel)}.standard .dashboard section{padding:24px}
+.standard .dashboard .brand-hero{padding:clamp(26px,3.8vw,54px);border-color:#43513b}
+.standard .dash-assist p,.standard .ai-editor>p,.standard .ai-guide>p{color:var(--muted);margin:7px 0 14px;font-size:14px}
+.assist-heading{display:flex;align-items:center;gap:10px}.standard .assist-heading h2{margin:0}.spark{display:inline-grid;place-items:center;width:34px;height:34px;border:1px solid #647d47;border-radius:9px;color:var(--lime);background:#293720;font-size:21px}
+.ai-form{margin-top:16px}.standard .compact-form{gap:11px}.compact-form .field{gap:5px}.ai-form>.primary{justify-content:space-between}
+.section-heading{display:flex;align-items:center;justify-content:space-between;margin:22px 0 12px;gap:12px}.standard .section-heading h2,.standard .dashboard-lower h2,.standard .club-menu h2{margin:0;font-size:22px;letter-spacing:-.045em}
+.section-heading time,.metric small,.due-row span,.due-row time{color:var(--muted);font-size:13px}
+.metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.metric{display:flex;flex-direction:column;gap:8px;background:#1c241d;border:1px solid #394539;border-radius:13px;padding:17px 20px}.metric:hover{border-color:#8b9e65}.metric>span{color:#dbe4d8;font-size:14px}.metric strong{font-size:clamp(27px,3vw,42px);line-height:1;letter-spacing:-.07em;color:#e4f4c1}
+.dashboard-lower{margin-top:16px}.dashboard-lower section,.club-menu{min-width:0}.standard .dashboard-lower h2,.standard .club-menu h2{margin-bottom:14px;font-size:18px}
+.due-row{display:grid;grid-template-columns:minmax(110px,1.1fr) .75fr auto;gap:10px;padding:8px 0;border-top:1px solid #394239;font-size:14px}.due-row b{font-weight:550}.inline-search{display:flex;align-items:flex-end;gap:10px}.club-menu{margin-top:16px}.dash-link{background:#2d362c;padding:8px 12px}
+.standard .assistant-grid{display:grid;grid-template-columns:1.12fr 1fr;gap:18px;align-items:start}.standard .ai-result,.standard .ai-guide{background:#202b1e;border-color:#50643e;min-height:245px}.standard .ai-guide .spark,.standard .ai-result .spark{margin-bottom:13px}
+.standard .ai-result p.result-label{font-size:13px;color:#d6ef9c;font-weight:600;margin:0 0 5px}.standard .ai-result h2{font-size:32px}.standard .ai-result p{white-space:pre-line;color:#e1e9dc}
+.example-list{display:grid;gap:7px}.example-list button{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;border:1px solid #50624a;border-radius:7px;text-align:left;background:#2d3929;font-size:14px}.example-list button:hover{border-color:#b4d188}
+.scene-scroll{max-width:100%;overflow:auto}.legacy .site-header{color:#f2f6ed}.legacy .site-header nav{color:#cad0ca}
+@media(max-width:860px){
+  .standard main.access-layout,.standard main.dashboard{width:94%;margin-top:18px}.standard main.access-layout{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:12px;min-height:0}
+  .register-grid{grid-template-columns:1fr}.dash-intro{grid-template-columns:1fr 1fr}.direct-nav{display:none}
+  .standard .dashboard .brand-hero{padding:24px}.standard .brand-hero h1{font-size:clamp(46px,6.5vw,68px)}.standard .dashboard section{padding:20px}
+}
+@media(max-width:640px){
+  .head-inner{width:100%;padding:0 13px;min-height:58px;gap:6px}.wordmark{gap:5px;font-size:19px;letter-spacing:-1px}.monogram{width:25px;height:27px;font-size:18px}
+  .standard .site-header nav,.legacy .site-header nav{gap:9px;font-size:12px}.site-header .assistant-link{gap:3px;padding:8px 7px}.site-header .public-register{display:none}.site-header .direct-nav{display:none}
+  .standard main.access-layout,.standard main.dashboard{width:calc(100% - 24px);margin:12px auto 32px}
+  .standard main.access-layout,.dash-intro,.dashboard-lower,.standard .assistant-grid{grid-template-columns:1fr;gap:12px}
+  .standard .brand-hero,.standard .dashboard .brand-hero{min-height:0;padding:20px 22px;border-radius:12px}.standard .brand-hero h1{font-size:clamp(44px,11.6vw,60px)}
+  .standard .brand-hero .hero-label{font-size:12px;margin-bottom:8px}.standard .brand-hero .hero-info{font-size:13px;line-height:1.45;margin:10px 0 13px;max-width:360px}.hero-button{min-height:36px;padding:8px 12px;font-size:13px}
+  .standard .access-card,.standard .dashboard section,.standard .analysis section{padding:19px;border-radius:12px}.standard .access-card h2{margin-bottom:17px}
+  .metrics{gap:6px}.metric{padding:11px 8px;gap:5px}.metric>span,.metric small{font-size:11px}.metric strong{font-size:26px}
+  .section-heading{margin-top:17px}.standard .section-heading h2{font-size:20px}.standard main.wide,.standard main.narrow{margin:22px auto;padding:0 12px}.standard h1{margin-bottom:16px}
+  .standard .table-wrap{max-width:calc(100vw - 65px)}.standard dl{grid-template-columns:1fr}.standard dd{margin-bottom:10px}.legacy .toast{width:max-content;max-width:92vw}
+}
+@media(max-width:350px){.site-header .public-login{display:none}.wordmark{font-size:18px}.head-inner{padding:0 9px}.standard .site-header nav,.legacy .site-header nav{gap:5px}}
+/* Show the photographic portion of the archived dashboard crop. */
+.standard section.brand-hero{background-image:none}
+.brand-hero::after{content:"";position:absolute;left:0;top:0;bottom:0;width:180%;z-index:-2;background:#1c261f url("/static/gym-hero.jpg") left center/cover no-repeat}
+.site-header nav,.standard .site-header nav,.site-header .direct-nav,.wordmark,.site-header .assistant-link{gap:0}
+.head-inner nav>*+*,.head-inner .direct-nav>a+a{margin-left:22px}
+.standard .site-header .head-inner nav>a+a,.standard .site-header .head-inner .direct-nav>a+a,.legacy .site-header .head-inner nav>a+a{margin-left:22px}
+.wordmark>span+span{margin-left:9px}.site-header .assistant-link>span{margin-right:6px}
+@media(max-width:640px){
+  .standard .site-header .head-inner nav>*+*,.standard .site-header .head-inner nav>a+a,.legacy .site-header .head-inner nav>*+*,.legacy .site-header .head-inner nav>a+a{margin-left:9px}
+  .wordmark>span+span{margin-left:6px}.site-header .assistant-link>span{margin-right:3px}
+}
+@media(max-width:860px){.head-inner .direct-nav+.assistant-link{margin-left:0}}
+@media(min-width:861px){.standard .site-header .head-inner nav>.direct-nav+.assistant-link,.legacy .site-header .head-inner nav>.direct-nav+.assistant-link{margin-left:22px}}

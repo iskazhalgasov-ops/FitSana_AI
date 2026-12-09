@@ -1,0 +1,21 @@
+test_club_with_only_standard_does_not_substitute_a_coachless_tariff (test_ai_tariff_datasets.TariffDatasetTests.test_club_with_only_standard_does_not_substitute_a_coachless_tariff) ... ok
+test_club_without_any_tariffs_returns_empty_catalog (test_ai_tariff_datasets.TariffDatasetTests.test_club_without_any_tariffs_returns_empty_catalog) ... ok
+test_seeded_club_recommends_coaching_at_budget_limit (test_ai_tariff_datasets.TariffDatasetTests.test_seeded_club_recommends_coaching_at_budget_limit) ... ok
+test_ai_results_are_in_qt_and_history (test_desktop.DesktopTests.test_ai_results_are_in_qt_and_history) ... ok
+test_client_crud_validation_search_and_persistence (test_desktop.DesktopTests.test_client_crud_validation_search_and_persistence) ... ok
+test_comparison_rates_profile_and_report_export (test_desktop.DesktopTests.test_comparison_rates_profile_and_report_export) ... ok
+test_external_password_change_invalidates_session (test_desktop.DesktopTests.test_external_password_change_invalidates_session) ... ok
+test_ai_budget_ambiguity_negation_and_input_boundaries (test_services.ServiceTests.test_ai_budget_ambiguity_negation_and_input_boundaries) ... ok
+test_client_dates_and_historical_price (test_services.ServiceTests.test_client_dates_and_historical_price) ... ok
+test_demo_mail_attachment_is_local_and_header_injection_rejected (test_services.ServiceTests.test_demo_mail_attachment_is_local_and_header_injection_rejected) ... ok
+test_history_account_scope_and_export_escaping (test_services.ServiceTests.test_history_account_scope_and_export_escaping) ... ok
+test_reset_attempts_persist_and_success_invalidates_old_password (test_services.ServiceTests.test_reset_attempts_persist_and_success_invalidates_old_password) ... ok
+test_three_datasets_have_independent_expected_results (test_services.ServiceTests.test_three_datasets_have_independent_expected_results) ... ok
+test_weighted_scores_and_equal_values (test_services.ServiceTests.test_weighted_scores_and_equal_values) ... ok
+test_csrf_and_unauthenticated_exports_are_protected (test_web.WebTests.test_csrf_and_unauthenticated_exports_are_protected) ... ok
+test_register_login_pages_and_authenticated_ai (test_web.WebTests.test_register_login_pages_and_authenticated_ai) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 6.582s
+
+OK

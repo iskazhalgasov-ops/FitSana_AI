@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-*
+!data/demo.sqlite3
+mail.ini
+.env
+.env.*
+demo_mail/
+exports/
+backups/
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.zip
