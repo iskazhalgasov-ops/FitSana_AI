@@ -8,8 +8,8 @@ _server = None
 _lock = threading.Lock()
 
 
-def open_website(path="/"):
-    """Reuse the local server until the desktop application exits."""
+def website_address(path="/", port=0):
+    """Start the read-only website on the desktop app's database."""
     global _server
     if not isinstance(path, str) or not path.startswith("/") or path.startswith("//"):
         raise ValueError("Жергілікті сайт беті қате көрсетілген.")
@@ -19,10 +19,15 @@ def open_website(path="/"):
             from main import Handler
 
             initialize()
-            server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+            server = ThreadingHTTPServer(("127.0.0.1", port), Handler)
             thread = threading.Thread(target=server.serve_forever, daemon=True)
             thread.start()
             _server = server
         address = f"http://127.0.0.1:{_server.server_port}{path}"
+    return address
+
+
+def open_website(path="/"):
+    address=website_address(path)
     webbrowser.open(address)
     return address

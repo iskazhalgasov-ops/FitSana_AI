@@ -42,7 +42,7 @@ class FitSanaWindow(QMainWindow,Pages):
         self.login_button=button('Кіру',self.submit_login,True);body.addWidget(self.login_button)
         body.addWidget(button('Тіркелу',self.show_register))
         body.addWidget(button('Құпиясөзді қалпына келтіру',self.show_recovery))
-        body.addWidget(label('Веб пен десктоп бір аккаунт пен ортақ базаны қолданады.','muted'))
+        body.addWidget(label('Қызметкерлер осы бағдарламаға кіреді. Сайт клиенттерге тарифтерді көрсетеді.','muted'))
         body.addStretch();outer.addWidget(panel,1)
         self.login_password.returnPressed.connect(self.submit_login)
         return page
@@ -59,7 +59,7 @@ class FitSanaWindow(QMainWindow,Pages):
             item=button(title,lambda checked=False,k=key:self.navigate(k))
             item.setObjectName('nav');item.setCheckable(True);self.nav_group.addButton(item)
             self.nav_buttons[key]=item;nav.addWidget(item)
-        nav.addStretch();nav.addWidget(button('Веб-нұсқаны ашу',self.open_web))
+        nav.addStretch();nav.addWidget(button('Сайтты ашу',self.open_web))
         nav.addWidget(button('Аккаунттан шығу',self.logout))
         self.who=label('','muted');nav.addWidget(self.who);layout.addWidget(sidebar)
         right=QVBoxLayout();right.setContentsMargins(26,24,26,18);right.setSpacing(15)
@@ -148,5 +148,5 @@ class FitSanaWindow(QMainWindow,Pages):
     def open_web(self):
         def launch():
             from site_launcher import open_website
-            open_website();self.inform('Веб-нұсқа браузерде ашылды. Деректер базасы ортақ.')
+            open_website();self.inform('Клиенттерге арналған сайт ашылды. Тарифтер ортақ базадан көрсетіледі.')
         self.attempt(launch)
